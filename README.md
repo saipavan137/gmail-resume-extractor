@@ -1,4 +1,4 @@
-## Gmail Resume Downloader (Command-Line Agent)
+## Gmail Resume Downloader
 
 This is a simple command-line Python agent that connects to Gmail via IMAP, scans all messages in a mailbox, and downloads resume-like attachments into a target folder.
 
